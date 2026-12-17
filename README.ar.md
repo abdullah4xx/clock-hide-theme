@@ -14,8 +14,8 @@
 - `wallpaper` — عنصر الخلفية
 - `themeInfo.xml` — معلومات الثيم (الاسم والمؤلف: Lockscreen Studio)
 
-</div>
-
 ## الترخيص
 
 هذا المشروع تحت [رخصة MIT](LICENSE).
+
+</div>
