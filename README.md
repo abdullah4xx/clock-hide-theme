@@ -11,3 +11,7 @@ The file `Lockscreen-Studio-1796396521282.theme` is a zip archive that contains:
 - `lock/lockstyle` — the lock screen style
 - `wallpaper` — the wallpaper entry
 - `themeInfo.xml` — the theme information (name and author: Lockscreen Studio)
+
+## License
+
+MIT. See [LICENSE](LICENSE).
